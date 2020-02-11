@@ -2,7 +2,7 @@
 
 ## ValidationLibrary.Rules
 
-- [`HasCodeownersRule`](\hascodeownersrule)
+- [`HasCodeownersRule`](hascodeownersrule)
 - [`HasDescriptionRule`](\hasdescriptionrule)
 - [`HasLicenseRule`](\haslicenserule)
 - [`HasNewestPtcsJenkinsLibRule`](\hasnewestptcsjenkinslibrule)
