@@ -1,6 +1,6 @@
-* [Validation Configuration](Validation Configuration.md)
+* [Validation Configuration](Validation-Configuration.md)
 * [Rules](Rules.md)
 * [Github Webhooks](Github.md)
 * [How to develop](Development.md)
-* [Console interface](Console Runner.md)
+* [Console interface](Console-Runner.md)
 * [Deployment guide](Deployment.md)
