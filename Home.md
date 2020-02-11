@@ -1,1 +1,6 @@
-Welcome to the repository-validator wiki!
+* [Validation Configuration](Validation Configuration.md)
+* [Rules](Rules.md)
+* [Github Webhooks](Github.md)
+* [How to develop](Development.md)
+* [Console interface](Console Runner.md)
+* [Deployment guide](Deployment.md)
