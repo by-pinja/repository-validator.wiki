@@ -10,7 +10,7 @@ This document describes basics for `repository-validator` development
 1. Create pull request to `test`-branch
 1. Wait for review
 1. Make fixes and/or merge the pull request if it was accepted. If you don't
-ahve permission for that, wait for a person who does.
+have permission for that, wait for a person who does.
 
 ## Build
 
