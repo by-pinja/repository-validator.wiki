@@ -8,7 +8,7 @@ validation reports.
 
 ## Configuration
 
-For production isuage, just replace the values in `appsettings.json` with
+For production usage, just replace the values in `appsettings.json` with
 correct values
 
 When developing, create `appsettings.Development.json` and
