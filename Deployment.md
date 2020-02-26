@@ -26,7 +26,7 @@ done with `Connect-AzAccount`.
 
 To quickly create & deploy to the environment, use
 `Deployment\Prepare-Environment.ps1`. It reads the configurations from
-`developer-settings.json`
+`developer-settings.json` which must be correctly configured.
 ```powershell
 ./Deployment/Prepare-Environment.ps1
 ```
