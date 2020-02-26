@@ -1,10 +1,10 @@
 # Deployment
 
-This document describes how `repository-validator` can be deployed to Azure.
+This document describes how the `repository-validator` can be deployed to Azure.
 
-Project `ValidationLibrary.AzureFunctions` can be deployed to Azure as Azure
-Function. This function validates repositories and reports to configured
-channel when it receives HTTP POST with json content from GitHub (Webhook)
+Project `ValidationLibrary.AzureFunctions` can be deployed to Azure as an Azure
+Function. This function validates repositories and reports to a configured
+channel when it receives HTTP POST with json content from GitHub (Webhook).
 
 These deployment examples uses powershell, but this can also be done otherwise.
 
@@ -24,7 +24,7 @@ To quickly create & deploy to the environment, use
 deployed in multiple ways, but here are few examples. Read
 `Deployment\azuredeploy.json` for additional parameters and documentation.
 
-Handle secrets with care, following secure string example is just for convience.
+Handle secrets with care, the following secure string example is just for convience.
 
 Azure PowerShell module
 ```powershell
