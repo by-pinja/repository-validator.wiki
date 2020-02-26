@@ -11,6 +11,19 @@ These deployment examples uses powershell, but this can also be done otherwise.
 NOTE: Azure PowerShell needs to have an authenticated sessions. This can be
 done with `Connect-AzAccount`.
 
+> For linux users wanting to use the powershell scripts:
+> 1. Install PowerShell Core for your distribution.
+> 2. Install Azure PowerShell module.
+> ```bash
+> $ pwsh
+> PS> Install-Module -Name Az -AllowClobber -Scope CurrentUser
+> ```
+> > See https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-3.5.0 for more info.
+> 3. Run the connect account command.
+> ```bash
+> PS> Connect-AzAccount
+> ```
+
 To quickly create & deploy to the environment, use
 `Deployment\Prepare-Environment.ps1`. It reads the configurations from
 `developer-settings.json`
@@ -18,6 +31,10 @@ To quickly create & deploy to the environment, use
 ./Deployment/Prepare-Environment.ps1
 ```
 
+> For linux,
+> ```bash
+> pwsh Deployment/Prepare-Environment.ps1
+> ```
 ## Creating environment with Powershell
 
 `Deployment\azuredeploy.json` contains definition of environment. It can be
