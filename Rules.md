@@ -1,6 +1,6 @@
-# References
+# Rules
+This page lists all rules the Repository Validator can validate.
 
-## ValidationLibrary.Rules
 
 - [`HasCodeownersRule`](HasCodeownersRule)
 - [`HasDescriptionRule`](HasDescriptionRule)
