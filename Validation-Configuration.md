@@ -1,6 +1,6 @@
 # Repository Validation Configuration guide
 ## Repository validator configuration.
-Using a web configuration or similar, it is possible to use environment variables to disable certain rules. To disable a rule *r*, set an environment variable as "Rules:*r*" to "disable". For example, to disable rule "HasLicenseRule", set "Rules:HasLicenseRule" as "disable".
+Using a web configuration or similar, it is possible to use environment variables to disable certain rules. To disable a rule *r*, set an environment variable as `Rules:*r*` to `disable`. For example, to disable rule `HasLicenseRule`, set `Rules:HasLicenseRule` as `disable`.
 
 All rules are enabled by default. Only set environment variables to disable rules.
 
