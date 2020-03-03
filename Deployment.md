@@ -82,3 +82,5 @@ endpoint with example json, which validates this repository
 ```powershell
 ./Testing/Test-Validation.ps1 -ResourceGroup 'my-resource-group' -WebAppName 'my-app-name'
 ```
+
+This will also call the status check endpoint and output the configuration of the repository validator.
