@@ -1,8 +1,8 @@
 ## `HasReadmeRule`
 
-This rule checks that repository has a README.md defined
+This rule checks that repository has a README.md defined 
 
-Readme file is used to improve the maintanability of our repositories. Readme should at least
+Readme file is used to improve the maintainability of our repositories. Readme should at least
 describe what project does and how project can be built/developed
 
 See https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-readmes for
