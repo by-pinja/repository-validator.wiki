@@ -1,6 +1,6 @@
 ## `HasReadmeRule`
 
-This rule checks that repository has a README.md defined 
+This rule checks that repository has a README.md defined. A readme file may of the form `readme` or `readme.***` where the '***' extension may be between 1 and 3 characters long. The readme file name is also case invariant.
 
 Readme file is used to improve the maintainability of our repositories. Readme should at least
 describe what project does and how project can be built/developed
