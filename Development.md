@@ -37,4 +37,4 @@ Testing development environment can be created by creating your own version of
 then running `.\Deployment\Prepare-Envrionment.ps1`. For more details,
 see the script.
 
-You can also use `.\Testing\Test-Validation.ps1` to test the Azure Function
+Then you can also use `.\Testing\Test-Validation.ps1` to test the Azure Function
