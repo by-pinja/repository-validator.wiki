@@ -21,6 +21,7 @@ dotnet build
 ```
 
 ## Testing
+The repository for free testing is  (protacon/)repository-validator-testing .
 
 ```
 dotnet test
