@@ -7,7 +7,7 @@ source projects.
 
 See https://help.github.com/en/articles/licensing-a-repository for guidance.
 
-License existance is only checked for public repositories.
+License existence is only checked for public repositories.
 
 
 To ignore HasLicenseRule validation, use following `repository-validator.json`
