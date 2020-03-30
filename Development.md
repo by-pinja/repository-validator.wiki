@@ -34,7 +34,7 @@ using following script
 ./Deployment/Create-RunSettingsFile -ResourceGroup 'resource-group-name'
 ```
 
-3. You can then use the console runner to run the validation locally. See Console Runner
+3. You can then use the console interface to run the validation locally. See [Console interface](Console-Runner)
 
 4. Finally, Testing development environment can be created by creating your own version of `developer-settings.example.json` as `developer-settings.json` and configure the file correctly. Then run `.\Deployment\Prepare-Envrionment.ps1`. For more details, see the script. Then you can use `.\Testing\Test-Validation.ps1` to test the Azure Function.
 E.g.
