@@ -23,20 +23,22 @@ dotnet build
 ## Testing
 The repository for free testing is  (protacon/)repository-validator-testing.
 
-To run the unit tests:
+1. To run the unit tests:
 ```
 dotnet test
 ```
 
-To run acceptances tests, create `.runsettings`-file with test parameters
+2. To run acceptances tests, create `.runsettings`-file with test parameters
 using following script
 ```powershell
 ./Deployment/Create-RunSettingsFile -ResourceGroup 'resource-group-name'
 ```
 
-Testing development environment can be created by creating your own version of
-`developer-settings.example.json` as `developer-settings.json` and
-then running `.\Deployment\Prepare-Envrionment.ps1`. For more details,
-see the script.
+3. You can then use the console runner to run the validation locally. See Console Runner
 
-Then you can use `.\Testing\Test-Validation.ps1` to test the Azure Function
+4. Finally, Testing development environment can be created by creating your own version of `developer-settings.example.json` as `developer-settings.json` and configure the file correctly. Then run `.\Deployment\Prepare-Envrionment.ps1`. For more details, see the script. Then you can use `.\Testing\Test-Validation.ps1` to test the Azure Function.
+E.g.
+```bash
+pwsh ./Deployment/Prepare-Environment.ps1
+pwsh ./Testing/Test-Validation.ps1 -ResourceGroup 'resource-group-name'
+```
