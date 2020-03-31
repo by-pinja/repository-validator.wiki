@@ -9,7 +9,7 @@ See https://help.github.com/en/github/creating-cloning-and-archiving-repositorie
 more information about GitHub readmes
 
 Automatic fix for this rule creates a pull request with a README.md template.
-Template is based on https://raw.githubusercontent.com/protacon/repository-validator/master/README_TEMPLATE.md
+Template is based on https://raw.githubusercontent.com/by-pinja/repository-validator/master/README_TEMPLATE.md
 
 
 To ignore HasReadmeRule validation, use following `repository-validator.json`
