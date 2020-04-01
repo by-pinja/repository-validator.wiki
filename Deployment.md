@@ -12,14 +12,19 @@ NOTE: Azure PowerShell needs to have an authenticated sessions. This can be
 done with `Connect-AzAccount`.
 
 > For linux users wanting to use the powershell scripts:
+>
 > 1. Install PowerShell Core for your distribution.
-> 2. Install Azure PowerShell module.
+> 1. Install Azure PowerShell module.
+>
 > ```bash
 > $ pwsh
 > PS> Install-Module -Name Az -AllowClobber -Scope CurrentUser
 > ```
-> > See https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-3.5.0 for more info.
+>
+> See https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-3.5.0 for more info.
+>
 > 3. Run the connect account command.
+>
 > ```bash
 > PS> Connect-AzAccount
 > ```
@@ -27,11 +32,13 @@ done with `Connect-AzAccount`.
 To quickly create & deploy to the environment, use
 `Deployment\Prepare-Environment.ps1`. It reads the configurations from
 `developer-settings.json` which must be correctly configured.
+
 ```powershell
 ./Deployment/Prepare-Environment.ps1
 ```
 
 > For linux,
+>
 > ```bash
 > pwsh Deployment/Prepare-Environment.ps1
 > ```
@@ -47,6 +54,7 @@ deployed in multiple ways, but here are few examples. Read
 Handle secrets with care, the following secure string example is just for convience.
 
 Azure PowerShell module
+
 ```powershell
 New-AzResourceGroupDeployment `
     -Name 'deployment-name' `
@@ -61,11 +69,13 @@ New-AzResourceGroupDeployment `
 ## Deploying site
 
 Build and pack `ValidationLibrary.AzureFunctions` into a directory
+
 ```
 dotnet publish -c Release -o my-publish-directory ValidationLibrary.AzureFunctions
 ```
 
 Create Zip file for deployment
+
 ```powershell
 Compress-Archive `
     -DestinationPath "publish.zip" `
@@ -74,6 +84,7 @@ Compress-Archive `
 
 Use [Publish-AzWebApp](https://docs.microsoft.com/en-us/powershell/module/az.websites/publish-azwebapp)
 to deploy the application
+
 ```powershell
 Publish-AzWebApp -ResourceGroupName $ResourceGroup -Name $WebAppName -ArchivePath $fullZipTarget -Force
 ```
@@ -82,10 +93,13 @@ Publish-AzWebApp -ResourceGroupName $ResourceGroup -Name $WebAppName -ArchivePat
 
 To test the deployment, you can use `Test-Validation.ps1`. This calls the validation
 endpoint with example json, which validates this repository
+
 ```powershell
 ./Testing/Test-Validation.ps1 -ResourceGroup 'my-resource-group' -WebAppName 'my-app-name'
 ```
+
 or
+
 ```bash
 pwsh ./Testing/Test-Validation.ps1 -ResourceGroup 'my-resource-group' -WebAppName 'my-app-name'
 ```

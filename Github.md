@@ -8,6 +8,7 @@ for each repository separately. Repository level webhook should be used for
 developing.
 
 Webhook settings
+
 * Payload URL should be something like `https://<web app name here>.azurewebsites.net/api/RepositoryValidator?code=<code here>`.
 See [Azure Functions](#Azure-functions) payload URL generation
 * Content type should be `application/json`
@@ -32,7 +33,8 @@ Each repository may contain `repository-validator.json` file which can be used t
 Currently it can be used to ignore certain rules by adding the class name to `IgnoredRules` array.
 
 Example `repository-validator.json` file which ignores 4 rules.
-```
+
+```json
 {
     "Version": "1",
     "IgnoredRules": [
@@ -45,9 +47,6 @@ Example `repository-validator.json` file which ignores 4 rules.
 ```
 
 #### Github webhook
-
-
-
 
 --
 

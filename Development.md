@@ -16,29 +16,32 @@ have permission for that, wait for a person who does.
 
 This project requires [dotnet core](https://www.microsoft.com/net/download),
 see image used in Jenkinsfile for specific requirements.
-```
+
+```powershell
 dotnet build
 ```
 
 ## Testing
-The repository for free testing is  (protacon/)repository-validator-testing.
 
 1. To run the unit tests:
-```
+
+```powershell
 dotnet test
 ```
 
-2. To run acceptances tests, create `.runsettings`-file with test parameters
+1. To run acceptances tests, create `.runsettings`-file with test parameters
 using following script
+
 ```powershell
 ./Deployment/Create-RunSettingsFile -ResourceGroup 'resource-group-name'
 ```
 
-3. You can then use the console interface to run the validation locally. See [Console interface](Console-Runner)
+1. You can then use the console interface to run the validation locally. See [Console interface](Console-Runner)
 
-4. Finally, Testing development environment can be created by creating your own version of `developer-settings.example.json` as `developer-settings.json` and configure the file correctly. Then run `.\Deployment\Prepare-Envrionment.ps1`. For more details, see the script. Then you can use `.\Testing\Test-Validation.ps1` to test the Azure Function.
+1. Finally, Testing development environment can be created by creating your own version of `developer-settings.example.json` as `developer-settings.json` and configure the file correctly. Then run `.\Deployment\Prepare-Envrionment.ps1`. For more details, see the script. Then you can use `.\Testing\Test-Validation.ps1` to test the Azure Function.
 E.g.
-```bash
-pwsh ./Deployment/Prepare-Environment.ps1
-pwsh ./Testing/Test-Validation.ps1 -ResourceGroup 'resource-group-name'
+
+```powershell
+./Deployment/Prepare-Environment.ps1
+./Testing/Test-Validation.ps1 -ResourceGroup 'resource-group-name'
 ```
