@@ -1,4 +1,4 @@
-## `HasDescriptionRule`
+# `HasDescriptionRule`
 
 This rule checks that repository has a description with something in it.
 
@@ -7,7 +7,6 @@ repository contains. Description should be a short summary about the
 project domain.
 
 This rule doesn't have an automatic fix.
-
 
 To ignore HasDescriptionRule validation, use following `repository-validator.json`
 
@@ -19,4 +18,3 @@ To ignore HasDescriptionRule validation, use following `repository-validator.jso
     ]
 }
 ```
-

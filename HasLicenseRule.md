@@ -1,4 +1,4 @@
-## `HasLicenseRule`
+# `HasLicenseRule`
 
 This rule checks that a public repository has a license.
 
@@ -8,7 +8,6 @@ source projects.
 See https://help.github.com/en/articles/licensing-a-repository for guidance.
 
 License existence is only checked for public repositories.
-
 
 To ignore HasLicenseRule validation, use following `repository-validator.json`
 
@@ -20,4 +19,3 @@ To ignore HasLicenseRule validation, use following `repository-validator.json`
     ]
 }
 ```
-

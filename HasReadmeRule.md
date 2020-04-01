@@ -1,4 +1,4 @@
-## `HasReadmeRule`
+# `HasReadmeRule`
 
 This rule checks that repository has a README.md defined
 
@@ -11,7 +11,6 @@ more information about GitHub readmes
 Automatic fix for this rule creates a pull request with a README.md template.
 Template is based on https://raw.githubusercontent.com/by-pinja/repository-validator/master/README_TEMPLATE.md
 
-
 To ignore HasReadmeRule validation, use following `repository-validator.json`
 
 ```json
@@ -22,4 +21,3 @@ To ignore HasReadmeRule validation, use following `repository-validator.json`
     ]
 }
 ```
-

@@ -1,4 +1,5 @@
 # Rules
+
 This page lists all rules the Repository Validator can validate.
 
 - [`HasCodeownersRule`](HasCodeownersRule)
