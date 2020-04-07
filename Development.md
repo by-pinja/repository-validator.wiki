@@ -41,7 +41,7 @@ using following script
 1. Finally, Testing development environment can be created by creating your own version of `developer-settings.example.json` as `developer-settings.json` and configure the file correctly. Then run `.\Deployment\Prepare-Envrionment.ps1`. For more details, see the script. Then you can use `.\Testing\Test-Validation.ps1` to test the Azure Function.
 E.g.
 
-```powershell
-./Deployment/Prepare-Environment.ps1
-./Testing/Test-Validation.ps1 -ResourceGroup 'resource-group-name'
+```bash
+pwsh ./Deployment/Prepare-Environment.ps1
+pwsh ./Testing/Test-Validation.ps1 -ResourceGroup 'resource-group-name'
 ```
