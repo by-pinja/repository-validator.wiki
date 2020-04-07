@@ -38,9 +38,12 @@ using following script
 
 1. You can then use the console interface to run the validation locally. See [Console interface](Console-Runner)
 
-1. Finally, Testing development environment can be created by creating your own version of `developer-settings.example.json` as `developer-settings.json` and configure the file correctly. Then run `.\Deployment\Prepare-Envrionment.ps1`. For more details, see the script. Then you can use `.\Testing\Test-Validation.ps1` to test the Azure Function.
-E.g.
+1. Finally, Testing development environment can be created by creating your own version of `developer-settings.example.json` as `developer-settings.json` and configure the file correctly.
+   - Then run `.\Deployment\Prepare-Envrionment.ps1`. For more details, see the script.
+      - > You may need to run `pwsh -c Connect-AzAccount` before running the prepare environment script for the first time.
+   - Then you can use `.\Testing\Test-Validation.ps1` to test the Azure Function.
 
+E.g.
 ```bash
 pwsh ./Deployment/Prepare-Environment.ps1
 pwsh ./Testing/Test-Validation.ps1 -ResourceGroup 'resource-group-name'
