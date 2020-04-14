@@ -37,7 +37,7 @@ To quickly create & deploy to the environment, use
 ./Deployment/Prepare-Environment.ps1
 ```
 
-> For linux,
+> E.g.,
 >
 > ```bash
 > pwsh Deployment/Prepare-Environment.ps1
