@@ -40,7 +40,7 @@ To quickly create & deploy to the environment, use
 > E.g.,
 >
 > ```bash
-> pwsh Deployment/Prepare-Environment.ps1
+> pwsh ./Deployment/Prepare-Environment.ps1
 > ```
 
 For testing you can move ahead to Testing the deployment.
