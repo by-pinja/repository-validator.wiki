@@ -95,13 +95,13 @@ To test the deployment, you can use `Test-Validation.ps1`. This calls the valida
 endpoint with example json, which validates this repository
 
 ```powershell
-./Testing/Test-Validation.ps1 -ResourceGroup 'my-resource-group'
+./Testing/Test-Validation.ps1
 ```
 
 or
 
 ```bash
-pwsh ./Testing/Test-Validation.ps1 -ResourceGroup 'my-resource-group'
+pwsh ./Testing/Test-Validation.ps1
 ```
 
 This will also call the status check endpoint and output the configuration of the repository validator.
