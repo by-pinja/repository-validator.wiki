@@ -45,7 +45,7 @@ To quickly create & deploy to the environment, use
 
 For testing, you can move ahead to **Testing the deployment**.
 
-## Creating environment with Powershell
+### Creating environment with Powershell
 
 `Deployment\azuredeploy.json` contains definition of environment. It can be
 deployed in multiple ways, but here are few examples. Read
@@ -66,7 +66,7 @@ New-AzResourceGroupDeployment `
     -environment 'Development'
 ```
 
-## Deploying site
+### Deploying site
 
 Build and pack `ValidationLibrary.AzureFunctions` into a directory
 
