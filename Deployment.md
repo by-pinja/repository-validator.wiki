@@ -30,8 +30,7 @@ done with `Connect-AzAccount`.
 > ```
 
 To quickly create & deploy to the environment, use
-`Deployment\Prepare-Environment.ps1`. It reads the configuration from
-`developer-settings.json` which must be correctly configured.
+`Deployment\Prepare-Environment.ps1`. Prepare the azure development environment by creating your own version of developer-settings.example.json as developer-settings.json and configure the file correctly.
 
 ```powershell
 ./Deployment/Prepare-Environment.ps1
