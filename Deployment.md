@@ -43,7 +43,7 @@ To quickly create & deploy to the environment, use
 > pwsh ./Deployment/Prepare-Environment.ps1
 > ```
 
-For testing you can move ahead to Testing the deployment.
+For testing, you can move ahead to **Testing the deployment**.
 
 ## Creating environment with Powershell
 
