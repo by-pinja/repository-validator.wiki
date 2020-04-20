@@ -30,7 +30,7 @@ done with `Connect-AzAccount`.
 > ```
 
 To quickly create & deploy to the environment, use
-`Deployment\Prepare-Environment.ps1`. It reads the configurations from
+`Deployment\Prepare-Environment.ps1`. It reads the configuration from
 `developer-settings.json` which must be correctly configured.
 
 ```powershell
@@ -96,13 +96,13 @@ To test the deployment, you can use `Test-Validation.ps1`. This calls the valida
 endpoint with example json, which validates this repository
 
 ```powershell
-./Testing/Test-Validation.ps1
+./Testing/Test-Validation.ps1 -ResourceGroup repovalidato-dev-anfi
 ```
 
 or
 
 ```bash
-pwsh ./Testing/Test-Validation.ps1
+pwsh ./Testing/Test-Validation.ps1 -ResourceGroup repovalidato-dev-anfi
 ```
 
 This will also call the status check endpoint and output the configuration of the repository validator.
