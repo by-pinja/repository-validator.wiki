@@ -31,7 +31,7 @@ dotnet test
 2. Prepare the azure development environment by creating your own version of `developer-settings.example.json` as `developer-settings.json` and configure the file correctly.
    - Then run `.\Deployment\Prepare-Envrionment.ps1`. For more details, see the script.
       - > You may need to run `pwsh -c Connect-AzAccount` before running the prepare environment script for the first time.
-   - Then you can use `.\Testing\Test-Validation.ps1` to test the Azure Function.
+   - Then you can use `.\Testing\Test-Validation.ps1 -ResourceGroup 'resource-group-name'` to test the Azure Function.
 
 E.g.
 ```bash
