@@ -44,6 +44,7 @@ To quickly create & deploy to the environment, use
 > ```
 
 For testing, you can move ahead to **Testing the deployment**.
+The following are some of the individual steps.
 
 ### Creating environment with Powershell
 
