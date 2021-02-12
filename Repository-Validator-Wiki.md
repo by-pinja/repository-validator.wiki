@@ -1,3 +1,5 @@
+This wiki provides general documentation about Repository Validator.
+
 * [Validation Configuration](Validation-Configuration)
 * [Rules](Rules)
 * [Github Webhooks](Github)
