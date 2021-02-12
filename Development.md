@@ -46,3 +46,6 @@ using following script
 ```
 
 4. You can then use the console interface to run the validation locally. See [Console interface](Console-Runner)
+
+## Code Coverage
+There is as `GenerateCodeCoverage.ps1` script in the root of the repository for code coverage report generation.
